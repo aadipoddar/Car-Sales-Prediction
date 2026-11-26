@@ -1,0 +1,74 @@
+This is the dataset with all the files provided, study and analyse it completely and accurately,
+i want to write a proper and good research paper on this dataset,
+suggest what models and how many models and complete worflow to apply for best possible results ,
+suggest some good state of art and modern models that it can run on google colab,
+also giving the best results with proper hyperparameter tuning,
+first suggest workflow and everything then we can start implementing,
+
+
+
+Eg of some models that i can search on internet,
+and other required machine learning models
+
+I want to apply in total of 10 models, search the web for the same,
+I have attached a reference paper for the same as well in the particular field,
+u can take suggestions and inspirations,
+create a detailed research specific colab file with proper excel exports in each step and high quality graphs, charts and visualizations.
+train the models with proper hyperparameter tuning as suited,
+create and run each cell, check for errors , imporve it and then move to the next,
+If a model does not perform well even after everything then remove the model
+
+Download the dataset directly instead of uploading 
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("dhrubangtalukdar/mercedes-global-car-sales-2020-2025")
+
+print("Path to dataset files:", path)
+
+note it is necessary to run all the cells, if you can run in colab, if you cant skip i will do it , check and fix errors as necessary and improve results if necessary
+
+keep everything simple so it runs on colab CPU, not too heavy
+also you can give me one cell or few cells at a time not all at once so i can test revert and then move on
+for reference you can check some of my work in C:\Dev\Research
+
+
+
+i have run the notebook and the results are stored in the results folder
+now start writing the research paper in simple words, extremely simple language,
+write it in such a way that it is ai free and plag free,
+write the paper in a research paper way,
+should be well detailed and technical according to the predictions made and the results and models used,
+write sections -
+
+Abstract (150 words)
+Introduction (10 paragraphs)
+Proposed method (1 paragraph each)
+	- Dataset used 
+	- Data Preprocessing
+	- Data Splitting
+	- Model Wokflow 
+	- Correlation Matrix 
+Technology Used (explanation of each model used, how and why was it used along with hyperparameters used) (1 paragraph each) 
+Evaluation Matrices (1 paragraph each)
+Results with tables and explanation (4 5 paragraphs)
+Conclusion (1 paragraph)
+Future work (1 paragraph)
+
+also include all other sections that u feel necessary accordig to the research and the notebook with figure charts etc
+like the one in the reference folder
+
+
+
+Model	R²	MAE	RMSE	MedAE	sMAPE	R²_log
+CatBoost	0.984	150	366	32	20.5	0.979
+Stacking fusion	0.970	189	501	47	24.5	0.972
+LightGBM	0.956	229	607	56	26.7	0.968
+XGBoost	0.952	260	634	75	29.5	0.964
+Random Forest	0.943	270	690	56	27.2	0.967
+Extra Trees	0.932	301	754	53	30.7	0.958
+FT-Transformer	0.923	372	802	91	40.5	0.943
+SVM (RBF)	0.898	342	924	95	46.5	0.922
+Ridge	0.895	534	937	177	62.8	0.868
+Decision Tree	0.890	414	959	95	32.9	0.960
+k-NN	0.878	444	1010	122	47.6	0.922

@@ -1,0 +1,63 @@
+{
+ "1. Ridge Regression": {
+  "alpha": 52.05334287092526
+ },
+ "2. k-Nearest Neighbours": {
+  "k": 18,
+  "weights": "distance"
+ },
+ "3. Support Vector Machine": {
+  "C": 3.6290477137833994,
+  "gamma": "scale",
+  "epsilon": 0.4981751363953868
+ },
+ "4. Decision Tree": {
+  "max_depth": 25,
+  "min_samples_leaf": 11
+ },
+ "5. Random Forest": {
+  "n_estimators": 800,
+  "max_depth": null,
+  "min_samples_leaf": 8,
+  "max_features": 0.3075559699886874
+ },
+ "6. Extra Trees": {
+  "n_estimators": 800,
+  "max_depth": 24,
+  "min_samples_leaf": 13,
+  "max_features": 0.3065298393911431
+ },
+ "7. XGBoost": {
+  "n_estimators": 200,
+  "max_depth": 4,
+  "learning_rate": 0.019184219869968384,
+  "subsample": 0.960625595946244,
+  "colsample_bytree": 0.7029471019076488,
+  "reg_lambda": 6.9815623275627425,
+  "min_child_weight": 14
+ },
+ "8. LightGBM": {
+  "n_estimators": 200,
+  "num_leaves": 43,
+  "learning_rate": 0.01764468010226642,
+  "min_child_samples": 19,
+  "subsample": 0.8021577794805572,
+  "colsample_bytree": 0.8472999133852517,
+  "reg_lambda": 8.856889009607407
+ },
+ "9. CatBoost": {
+  "iterations": 1300,
+  "depth": 5,
+  "learning_rate": 0.01855998084649059,
+  "l2_leaf_reg": 1.8659959624904914
+ },
+ "10. FT-Transformer": {
+  "d_token": 64,
+  "n_blocks": 3,
+  "n_heads": 4,
+  "dropout": 0.023233444867279785,
+  "lr": 0.0029621516588303515,
+  "weight_decay": 6.358358856676247e-05,
+  "batch_size": 512
+ }
+}
